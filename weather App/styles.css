@@ -1,0 +1,105 @@
+body{
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+}
+#container{
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 300px;
+    max-width: 400px;
+}
+h1, label, p{
+    color: #333;
+    margin: 8px 0;
+}
+input[type="text"]{
+    width: 80%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+
+}
+button{
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: 15px;
+
+}
+button:hover{
+    background-color: #45a049;
+}
+#tempDisplay p{
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: bold;
+}
+#Weather{
+    margin-top: 15px;
+    font-size: 18px;
+    color: #555;
+}
+#weatherDescription{
+    margin-top: 10px;
+    font-size: 16px;
+    color: #777;
+    display: none;
+    height: 200px;
+}
+#humidity{
+    margin-top: 10px;
+    font-size: 16px;
+    color: #777;
+    display: none;
+}   
+#forecast{
+    margin-top: 10px;
+    font-size: 16px;
+    color: #777;
+    display: none;
+}
+#hourlyForecast{
+    margin-top: 50px;
+    font-size: 16px;
+    color: #777;
+    display: none;
+    white-space: pre-wrap;
+    justify-content: space-between;
+}
+.hourly-item{
+    margin-bottom: 10px;
+    flex:0 0 auto;  
+    width: 80px;    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+}
+.hourly-item img{
+    width: 50px;
+    height: 50px;
+    margin-bottom: 5px;
+}
+#hourlyTitle{
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+    display: none;
+}   
+
